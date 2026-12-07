@@ -1,0 +1,21 @@
+{
+  "repo": "zotero-citation-library-sync-full-setup",
+  "product": "Zotero Citation Library Sync Full",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "zotero-citation-library-sync",
+    "zotero-citation-library-sync-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Zotero Citation Library Sync Full Setup"
+}
